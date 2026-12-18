@@ -1,44 +1,35 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Photography</title>
-    <link rel="stylesheet" href="./photography.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Photography · Om Vyas</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <div class="container">
-        <header>
-            <img src="images/websitelogo.png" alt="My Logo" class="logo" width="115" height="115">
-        </header>
-
-        <nav>
-            <a href="index.html">HOME</a>
-            <a href="projects.html">PROJECTS</a>
-            <a href="photography.html">PHOTOGRAPHY</a>
-            <a href="about.html">ABOUT</a>
-        </nav>
-
-        <main>
-            <h1>Photography</h1>
-            <p>My dream camera is the Nikon D7000. All of these pictures have been taken on my iPhone 14 Pro.</p>
-
-            <div class="photo-grid">
-                <img src="images/wheel.JPG" alt="wheel" width="400">
-                <img src="images/muffins.jpg" alt="muffins" width="400">
-                <img src="images/lily.jpg" alt="lily" width="400">
-                <img src="images/streetcar.jpg" alt="streetcar" width="500">
-                <img src="images/waterfall.jpg" alt="waterfall" width="550">
-                <img src="images/rabbit.jpg" alt="rabbit" width="550">
-            </div>
-        </main>
-    </div>
-
-    <footer>
-        <p>Copyright 2025©</p>
-    </footer>
+  <header class="wrap">
+    <a class="brand" href="index.html" aria-label="Om Vyas home">OV<span>.</span></a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="photography.html" aria-current="page">Photography</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+  <main>
+<section class="wrap">
+  <h1>Photography<span>.</span></h1>
+  <p>I took these photos on my iPhone 14 Pro. My dream camera is the Nikon D7000.</p>
+  <div class="grid">
+  <a href="images/streetcar.jpg"><img src="images/streetcar.jpg" alt="Car under a streetlight" loading="lazy"></a>
+  <a href="images/waterfall.jpg"><img src="images/waterfall.jpg" alt="Waterfall over rocks" loading="lazy"></a>
+  <a href="images/lily.jpg"><img src="images/lily.jpg" alt="White lily" loading="lazy"></a>
+  <a href="images/wheel.JPG"><img src="images/wheel.JPG" alt="Alloy wheel" loading="lazy"></a>
+  <a href="images/rabbit.jpg"><img src="images/rabbit.jpg" alt="Rabbit in the grass" loading="lazy"></a>
+  <a href="images/muffins.jpg"><img src="images/muffins.jpg" alt="Fresh muffins" loading="lazy"></a>
+</div>
+</section>
+  </main>
+  <footer class="wrap">© Om Vyas <a href="https://github.com/omvyaspro">GitHub ↗</a></footer>
 </body>
-
 </html>

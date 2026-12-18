@@ -1,36 +1,39 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Website - Om Vyas</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home · Om Vyas</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <div class="container">
-        <header>
-            <img src="images/websitelogo.png" alt="My Logo" class="logo" width="115" height="115">
-        </header>
-
-        <nav>
-            <a href="index.html">HOME</a>
-            <a href="projects.html">PROJECTS</a>
-            <a href="photography.html">PHOTOGRAPHY</a>
-            <a href="about.html">ABOUT</a>
-        </nav>
-
-        <main>
-            <h1>Om Vyas</h1>
-            <p>Welome to my website! This website showcases everything about me from my projects, to my passions.</p>
-        </main>
-
-        <footer>
-            <p>Copyright 2025©</p>
-        </footer>
-    </div>
+  <header class="wrap">
+    <a class="brand" href="index.html" aria-label="Om Vyas home">OV<span>.</span></a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="photography.html">Photography</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+  <main>
+<section class="hero">
+  <div class="wrap">
+    <small>Engineering &amp; photography</small>
+    <h1>Om Vyas<span>.</span></h1>
+    <p>I’m a fourth-year Computer Engineering student at The Ohio State University.</p>
+    <div class="actions"><a href="projects.html">View projects ↗</a><a href="about.html">About me →</a></div>
+  </div>
+</section>
+<section class="wrap">
+  <div class="row"><h2>Selected photos</h2><a href="photography.html">View gallery →</a></div>
+  <div class="grid">
+  <a href="images/waterfall.jpg"><img src="images/waterfall.jpg" alt="Waterfall over rocks" loading="lazy"></a>
+  <a href="images/lily.jpg"><img src="images/lily.jpg" alt="White lily" loading="lazy"></a>
+  <a href="images/wheel.JPG"><img src="images/wheel.JPG" alt="Alloy wheel" loading="lazy"></a>
+</div>
+</section>
+  </main>
+  <footer class="wrap">© Om Vyas <a href="https://github.com/omvyaspro">GitHub ↗</a></footer>
 </body>
-
 </html>
